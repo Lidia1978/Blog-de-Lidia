@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PENSAMIENTOS Y OTRAS HISTORIAS</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3e5f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #4b006e, #9c27b0);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: linear-gradient(135deg, #6a1b9a, #ba68c8);
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+    .post {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .post.welcome {
+      background: linear-gradient(135deg, #e1bee7, #ce93d8);
+      color: #4b006e;
+      font-weight: bold;
+      text-align: center;
+    }
+    .post h2 {
+      margin-top: 0;
+    }
+    .federici {
+      font-weight: bold;
+      color: #6a1b9a;
+    }
+    footer {
+      background: linear-gradient(135deg, #4b006e, #9c27b0);
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PENSAMIENTOS Y OTRAS HISTORIAS</h1>
+    <p>Compartiendo ideas y proyectos</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Sobre mí</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <div class="container">
+    <div class="post welcome">
+      <h2>Bienvenida</h2>
+      <p>Hola, tengo 47 años, soy trabajadora social y madre. Este es un espacio donde comparto pensamientos y pequeñas historias que quiero contar. Tengo muchas cosas que decir y espero que, al compartir ideas, te sientas identificada porque quizás a ti también te pasa. ¡Gracias por visitar mi blog!</p>
+    </div>
+
+    <div class="post">
+      <h2>Reflexión sobre la menopausia</h2>
+      <p><em>Publicado el 1 de diciembre de 2025</em></p>
+      <p>La menopausia está de moda, aunque siempre ha existido. La perimenopausia suele comenzar antes de los 50 años, pero es frecuente que los cambios que ocurren alrededor de los 50 se atribuyan únicamente a las hormonas. Sin embargo, los cambios hormonales siempre han existido y a esta edad se incrementan de manera significativa. A esto se suman los roles de género asignados, la presión social por mantenernos jóvenes y al 100%, y la experiencia acumulada de la vida, lo que nos hace decir “hasta aquí hemos llegado”. No podemos reducir esta experiencia a lo hormonal; somos personas con responsabilidades acumuladas, cargas familiares y de cuidados, y a menudo nos sentimos exhaustas. Los cambios de humor y la sensación de límite reflejan años de sobrecarga y cansancio. Los 50 años de las mujeres me parecen más explotados que los 50 años del hombre, porque además de los cambios biológicos, llevamos una carga social y familiar intensa. Debemos reconocer que la sintomatología no se puede entender solo desde la biología: el contexto social y las responsabilidades que asumimos influyen enormemente. Esta perspectiva conecta con teorías feministas como las de <span class="federici">Silvia Federici</span>, quien analiza cómo el capitalismo explota el trabajo de cuidados de las mujeres y cómo la redistribución de estos cuidados y la valoración del tiempo propio son claves para la autonomía y el bienestar femenino. Para más información, puedes consultar su obra <a href="https://www.versobooks.com/books/1780-caliban-and-the-witch" target="_blank">Calibán y la bruja</a>.</p>
+    </div>
+
+    <div class="post">
+      <h2>Título de la entrada 2</h2>
+      <p><em>Publicado el 2 de diciembre de 2025</em></p>
+      <p>Aquí va otra entrada de ejemplo. Puedes duplicar estas secciones para añadir más publicaciones a medida que avances.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Mi Blog. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
